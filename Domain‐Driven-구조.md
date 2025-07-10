@@ -1,3 +1,4 @@
+```
 src/
 ├── api/
 │   ├── client/
@@ -71,3 +72,4 @@ src/
     ├── filterStore.js           # 필터링 상태
     ├── userStore.js             # 사용자 프로필
     └── globalStore.js           # 전역 상태
+```
