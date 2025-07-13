@@ -31,7 +31,7 @@ src/
 │   ├── components/                   # 버튼, 카드 등 공통 UI 컴포넌트
 │   ├── hooks/                        # 전역 커스텀 훅
 │   ├── store/                        # 전역 상태관리 (예: 로그인 상태, 모달 등)
-│   ├── lib/                          # axios, 유틸 함수 등
+│   ├── client                        # axios, query client, intercept 유틸 함수 등
 │   ├── constants/                    # API_BASE_URL 등
 │   └── types/                        # 여러 도메인에서 공유되는 전역 타입
 │
