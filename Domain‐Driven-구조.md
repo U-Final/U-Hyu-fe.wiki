@@ -1,3 +1,4 @@
+# 폴더 구조
 ```
 src/
 ├── features/                     # 도메인(기능)별 핵심 비즈니스 로직
@@ -39,10 +40,30 @@ src/
 └── index.tsx
 ```
 features/ 안에 각 도메인을 평등하게 나열.
-## 각 features 에서 보충 설명
+
+## features 에서 보충 설명
+features/ 각 폴더는 하나의 도메인(기능 단위)을 기준으로 구성되며,다음과 같은 하위 구조를 포함할 수 있습니다.
+그리고 최상위 `index.ts`에서 배럴 익스포트(barrel export)를 통해 외부에 노출합니다.
+
+## 예시 구조
+```
+features/xxx/
+├── api/                  # API 요청 관련
+│   ├── endpoints.ts      # API 경로 상수 정의
+│   └── index.ts          # Axios 기반 요청 함수 정의
+├── hooks/                # TanStack Query 기반의 쿼리/변이 훅
+├── components/           # 해당 도메인에서 사용하는 UI 컴포넌트
+├── store/                # 상태 관리 (Zustand 등)
+├── types/
+└── index.ts              # ✅ 상위 디렉토리에서 barrel export 관리
+```
+
 |항목|경로|설명|
-|:--:|:--:|:--:|
-|API 경로 상수|||
-||||
-||||
-||||
+|:--|:--|:--|
+|API 경로 상수|`api/endpoints.ts`|API URL들을 상수로 관리|
+|Axios 요청 함수|`api/index.ts`|실제 HTTP 요청 함수 정의|
+|Query/Mutation 훅|`hooks/`|TanStack Query 기반 비동기 훅|
+|도메인 전용 타입|`type/`|각 도메인에서만 사용하는 타입 정의|
+|상태 관리|`store/`|도메인 또는 전역 상태관리 (Zustand 등)|
+|UI 컴포넌트|`components/`|그 도메인에서만 쓰이는 뷰 컴포넌트|
+|배럴 익스포트|`index.ts`|위 모든 모듈을 export 해주는 진입점 ex. export * from `./api`|
