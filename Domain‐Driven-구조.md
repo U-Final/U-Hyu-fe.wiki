@@ -66,4 +66,4 @@ features/xxx/
 |도메인 전용 타입|`type/`|각 도메인에서만 사용하는 타입 정의|
 |상태 관리|`store/`|도메인 또는 전역 상태관리 (Zustand 등)|
 |UI 컴포넌트|`components/`|그 도메인에서만 쓰이는 뷰 컴포넌트|
-|배럴 익스포트|`index.ts`|위 모든 모듈을 export 해주는 진입점 ex. export * from `./api`|
+|배럴 익스포트|`index.ts`|위 모든 모듈을 export 해주는 진입점 ex. `export * from ./api`|
