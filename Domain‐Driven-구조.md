@@ -12,7 +12,7 @@ src/
 │   │   ├── components/
 │   │   └── index.ts
 │   │
-│   ├── feature/
+│   ├── feature_name/
 │   │   ├── apis/          # 관련 API 함수 모음
 │   │   ├── components/    # UI 컴포넌트
 │   │   ├── hooks/         # 전용 커스텀 훅
