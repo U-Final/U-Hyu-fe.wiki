@@ -3,30 +3,24 @@
 src/
 ├── features/                     # 도메인(기능)별 핵심 비즈니스 로직
 │   ├── user/                         # 사용자 관련 기능
-│   │   ├── api/
+│   │   ├── apis/
 │   │   │   ├── userApi.ts
 │   │   │   ├── types.ts
 │   │   │   └── endpoints.ts      # API 경로 상수 정의 (ex. USER_API = "/api/user")
 │   │   ├── hooks/
 │   │   │   ├── useUserQuery.ts
-│   │   │   └── useUserMutation.ts
 │   │   ├── components/
 │   │   └── index.ts
 │   │
-│   ├── auth/                         # 인증 (OAuth, JWT)
-│   │
-│   ├── map/                          # 지도 도메인
-│   │
-│   ├── store/                        # 제휴 매장/스토어 도메인
-│   │
-│   ├── footprint/                    # 사용자 발자국 도메인
-│   │
-│   ├── mymap/                        # 개인 지도 도메인
-│   │
-│   ├── recommendation/              # 추천 알고리즘 도메인
-│   │
-│   └── admin/                        # 관리자/통계 도메인
-│
+│   ├── feature/
+│   │   ├── apis/          # 관련 API 함수 모음
+│   │   ├── components/    # UI 컴포넌트
+│   │   ├── hooks/         # 전용 커스텀 훅
+│   │   ├── types/         # 관련 타입 정의
+│   │   ├── constants/     # 상수
+│   │   ├── index.ts       # 이 feature를 묶는 배럴스피너?
+│   │   └── etc/           # 각자 필요하다고 생각되는 기타 폴더
+│   │ 
 ├── shared/                       # 프로젝트 전역 공유 리소스
 │   ├── components/                   # 버튼, 카드 등 공통 UI 컴포넌트
 │   ├── hooks/                        # 전역 커스텀 훅
@@ -35,8 +29,8 @@ src/
 │   ├── constants/                    # API_BASE_URL 등
 │   └── types/                        # 여러 도메인에서 공유되는 전역 타입
 │
-├── pages/                        # 라우팅 페이지 (Next.js 또는 React Router 기준)
-├── tests/
+├── pages/                        # 페이지 관련 (React Router 기준)
+├── routes/                       # path 라우트 관련
 └── index.tsx
 ```
 features/ 안에 각 도메인을 평등하게 나열.
