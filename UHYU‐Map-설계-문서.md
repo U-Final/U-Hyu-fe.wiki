@@ -1,6 +1,3 @@
-
-# UHYU Map 설계 철학 및 구조 문서
-
 ## 1. 관심사 분리 (Separation of Concerns)
 
 ### 1.1 UI 상태 (MapUIContext)
