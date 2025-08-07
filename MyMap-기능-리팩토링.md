@@ -51,3 +51,12 @@
 - 공유 버튼을 더욱 눈에 띄는 위치로 이동
 <img width="625" height="399" alt="스크린샷 2025-08-07 오후 4 10 28" src="https://github.com/user-attachments/assets/5c465157-a84b-4244-9605-6da2d97b8455" />
 
+## 결과
+**시간 경과에 따른 페이지 경로 및 화면 클래스별 조회수**
+<p>
+<img width="174" height="195" alt="화 05 8월" src="https://github.com/user-attachments/assets/13a18b58-9268-4264-b23c-1c28cce76e22" />
+<img width="170" height="190" alt="스크린샷 2025-08-07 오후 3 40 29" src="https://github.com/user-attachments/assets/a797bb73-e597-4fc0-a7c7-bcb70974dd05" />
+<p/>
+
+
+
