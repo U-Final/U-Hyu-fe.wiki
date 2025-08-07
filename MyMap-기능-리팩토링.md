@@ -54,7 +54,7 @@
 ## 결과
 **시간 경과에 따른 페이지 경로 및 화면 클래스별 조회수**
 <p>
-<img width="174" height="195" alt="화 05 8월" src="https://github.com/user-attachments/assets/13a18b58-9268-4264-b23c-1c28cce76e22" />
+<img width="169" height="186" alt="스크린샷 2025-08-07 오후 4 28 09" src="https://github.com/user-attachments/assets/97c73a90-f6bf-4361-a48e-f6d168c903a8" />
 <img width="170" height="190" alt="스크린샷 2025-08-07 오후 3 40 29" src="https://github.com/user-attachments/assets/a797bb73-e597-4fc0-a7c7-bcb70974dd05" />
 <p/>
 
