@@ -1,7 +1,7 @@
 ## 현황 분석
 
 ### 사용자 설문
-<img width="765" height="539" alt="스크린샷 2025-08-07 오후 3 18 04" src="https://github.com/user-attachments/assets/2ebcc71f-f698-4664-af8f-fcca01021943" />
+<img width="712" height="229" alt="스크린샷 2025-08-07 오후 4 17 31" src="https://github.com/user-attachments/assets/ef9ee4a2-e640-4e6e-9e21-c6c10ef4d20b" />
 
 ### 성과 지표 분석
 - **활성 사용자**: 74명
