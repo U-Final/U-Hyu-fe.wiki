@@ -42,8 +42,8 @@
 - 단순 유저 선택 UX
 
 **After (개선)**
--  의미 있는 테마 선택 (텍스트 + 아이콘 + 설명)
-- 기MyMap만의 테마 경험 강조 → 브랜딩 강화
+- 의미 있는 테마 선택 (텍스트 + 아이콘 + 설명)
+- MyMap만의 테마 경험 강조 → 브랜딩 강화
 
 <img width="625" height="399" alt="스크린샷 2025-08-07 오후 4 11 01" src="https://github.com/user-attachments/assets/e946fa9d-f521-41cd-be2a-3336512db0ba" />
 
